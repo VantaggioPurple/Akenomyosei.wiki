@@ -1,0 +1,1 @@
+Hello everyone, this is a official wiki of the game Akenomyōsei, Okay so see you! (I don't know what else to write)
